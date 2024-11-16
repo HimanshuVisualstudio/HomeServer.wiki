@@ -1,1 +1,2 @@
-This is the instruction to backup Proxmox Server
+# Proxmox Backup and Restore Plan
+This document provides a comprehensive guide to back up your Proxmox environment, including virtual machines (VMs), system configurations, and ZFS pools. It also includes steps for restoring everything to its original state.
