@@ -1,4 +1,7 @@
+
 We will be installing or setting up Next cloud set up and we will go step by steps.
+
+### Windows
 
 1. Install the docker from [www.docker.com](www.docker.com).
 2. After installing the docker, search nextcloud docker and copy the apache. Here is the link [Docker Image](https://hub.docker.com/_/nextcloud)
@@ -8,7 +11,7 @@ We will be installing or setting up Next cloud set up and we will go step by ste
 
 4. Enter Username and password. This is the first time you will be setting the image and will setup next cloud.
 
-Installing using ubuntu
+### Installing using ubuntu
 
 1. Install apt and upgrade.
 
@@ -20,6 +23,11 @@ Installing using ubuntu
     `apt install sudo`
 
 3. Since nextcloud not available ,use the snap.Make sure snap is install and if not available use this command.
-    `sudo apt install snapd
-     sudo systemctl enable --now snapd.socket`
+
+    `sudo apt install snapd`
+
+     `sudo systemctl enable --now snapd.socket`
+
+
+References 👍 https://www.youtube.com/watch?v=Ro4V4cvIi4M
 
