@@ -8,5 +8,13 @@ We will be installing or setting up Next cloud set up and we will go step by ste
 
 4. Enter Username and password. This is the first time you will be setting the image and will setup next cloud.
 
+Installing using ubuntu
+
+1. Install apt and upgrade.
+    `apt update
+     apt upgrade -y`
+
+   
+
 
 
