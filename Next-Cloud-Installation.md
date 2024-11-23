@@ -22,12 +22,25 @@ We will be installing or setting up Next cloud set up and we will go step by ste
 
     `apt install sudo`
 
-3. Since nextcloud not available ,use the snap.Make sure snap is install and if not available use this command.
+3 Turn on the fuse on container from the option
 
-    `sudo apt install snapd`
+4. Since nextcloud not available ,use the snap.Make sure snap is install and if not available use this command.
 
-     `sudo systemctl enable --now snapd.socket`
+`apt install snapd -y`
 
+    5 . Install the next cloud
+`snap install nextcloud`
+If there is an error, run this command one more time
+
+6. Now run this command 
+`nextcloud.manual-install ve test`
+
+7. Add to the trusted domain so nextcloud allow the access.
+`ip a`
+`nextcloud.occ config:system:set trusted domains 1 --value=[ip address from above]`
 
 References 👍 https://www.youtube.com/watch?v=Ro4V4cvIi4M
+
+https://www.youtube.com/watch?v=427LxkdDzQs
+
 
