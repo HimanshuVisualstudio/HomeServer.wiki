@@ -15,7 +15,7 @@ We will be installing or setting up Next cloud set up and we will go step by ste
 
 1. Install apt and upgrade.
 
-    `apt update
+    `apt update &&
      apt upgrade -y`
 
 2. If no install sudo, install with the below command
