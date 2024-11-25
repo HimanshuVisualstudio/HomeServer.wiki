@@ -39,6 +39,38 @@ If there is an error, run this command one more time
 `ip a`
 `nextcloud.occ config:system:set trusted domains 1 --value=[ip address from above]`
 
+
+On some cases, if user login failed after running the ip address of the server.
+
+1. Check the user if it exist. We need to use the SQL database
+
+`sudo nextcloud.mysql-client`
+
+2. Login to the database
+
+`USE nextcloud;`
+
+3. Run the query to list users
+
+`SELECT * FROM oc_users;`
+
+4. Exit the database after confirming username
+
+`exit`
+
+5. After confirming username exists , lets reset the password
+
+`sudo nextcloud.occ user:resetpassword himanshu`
+Use the username which you see
+
+
+
+
+
+
+
+
+
 References 👍 https://www.youtube.com/watch?v=Ro4V4cvIi4M
 
 https://www.youtube.com/watch?v=427LxkdDzQs
