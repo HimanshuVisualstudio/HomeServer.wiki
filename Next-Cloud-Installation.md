@@ -15,21 +15,21 @@ We will be installing or setting up Next cloud set up and we will go step by ste
 
 1. Install apt and upgrade.
 
-    `apt update &&
-     apt upgrade -y`
+    ``apt update &&
+     apt upgrade -y``
 
 2. If no install sudo, install with the below command
 
-    `apt install sudo`
+    ```apt install sudo```
 
 3 Turn on the fuse on container from the option
 
 4. Since nextcloud not available ,use the snap.Make sure snap is install and if not available use this command.
 
-`apt install snapd -y`
+apt install snapd -y
 
     5 . Install the next cloud
-`snap install nextcloud`
+         `snap install nextcloud`
 If there is an error, run this command one more time
 
 6. Now run this command 
