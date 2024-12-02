@@ -16,6 +16,8 @@ Create a Server name Servar
    apt update && apt upgrade &&
    apt install curl
 
+
+
 5. Add user 
    adduser [username]
  Type and confirm password
@@ -32,4 +34,10 @@ Keep enter if you don't add to other information
    sudo sh get-docker .sh
 9. Manage group 
 sudo usermod -aG docker SUSER
+newgrp docker
+
+10. Install Portainer
+docker volume create portainer_data
+docker run -d -p 8000:8000
+-P 9443:9443 --name portainer - restart-always -v /var/run/doc
 
