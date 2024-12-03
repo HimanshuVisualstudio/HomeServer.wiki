@@ -70,6 +70,30 @@ Now its time to install cockpit for which we will create VM container.
 
 Click Finish 
 
+After VM created , lets add the resources in the CT.
+
+### Create Mount Point
+
+1. Go to Valut CT and Click Resources.
+2. Add mount point
+   * Mount point : 0
+   * Storage : data
+   * Disk Size : ALL AVAILABLE SIZE 
+   * Deselect Backup 
+   * Click create mount poing
+
+** Use `zfs list` to know the available size
+
+### Start VM
+
+* Start the VM
+* Login as a root user
+* `ls /`. (You should see the data directory)
+* Run this command which we do for every server
+  `apt update && apt upgrade -y`
+
+
+
 
 
 
