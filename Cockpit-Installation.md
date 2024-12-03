@@ -23,6 +23,8 @@ This should be in 9090 port.
 
 `wget https://github.com/45Drives/cockpit-identities/releases/download/v0.1.12/cockpit-identities_0.1.12-1focal_all.deb`
 
+4. ls 
+
 
 
 
