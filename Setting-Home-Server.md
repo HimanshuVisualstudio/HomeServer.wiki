@@ -52,6 +52,24 @@ Create a new directory
  Directory : /flash/disks
 Content : Disk Image,Container
 
+Now its time to install cockpit for which we will create VM container.
+
+## Server installation(Valut)
+
+1. Go To local from Datacenter
+2. Click the Template and download 
+   ubuntu-22.04-standard_22.04-1_amd64.tar.zst
+3.Click Create Container
+  * HostName: Vault
+  * Set up a password
+  * Select the ubuntu template that we just download
+  * Select Disks for storage
+* CPU 2
+* Ram : 1024
+* Netword : DHCP
+
+Click Finish 
+
 
 
 
