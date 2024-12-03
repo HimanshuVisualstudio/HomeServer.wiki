@@ -1,9 +1,9 @@
 This is the plan that we will be going through.
 We will go through the Storage. Two NVME drive and 4 SATA.
 
-Software Installation:
+# Software Installation:
 
-1. Proxmox
+1. Proxmox# 
 2. Cockpit
 
 
@@ -15,7 +15,7 @@ Verify with this command to make sure network is setup correctly
 
    `ip a`
 
-2. Storage Pool
+# Storage Pool
 * Create ZFS Pool (SATA)
    Name : Vault
    Raid Level : RaidZ
@@ -28,7 +28,7 @@ Create Pool
    Compression: lz4
    Click Create
 
-Check the Zfspools
+### Check the Zfspools
 
 zpools list (This will list all the zpools create.You should see flash and Vault)
 
